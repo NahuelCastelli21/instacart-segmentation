@@ -1,0 +1,11 @@
+duckdb
+pandas
+numpy
+pyarrow
+scikit-learn
+torch
+mlflow
+matplotlib
+kagglehub
+ydata-profiling
+setuptools<81
